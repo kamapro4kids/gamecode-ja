@@ -1,0 +1,24 @@
+{
+    "name": "gamecode-ja",
+    "version": "1.0.0",
+    "description": "GameCode 日本語チュートリアル",
+    "dependencies": {
+        "core": "*",
+        "builder": "*"
+    },
+    "files": [
+        "close.md",
+        "hello.md",
+        "move.md",
+        "destroy.md",
+        "interact.md",
+        "place.md",
+        "clean.md",
+        "fix.md",
+        "copy.md"
+    ],
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "blocksprj"
+}
