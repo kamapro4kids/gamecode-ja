@@ -15,8 +15,7 @@
         "place.md",
         "clean.md",
         "fix.md",
-        "copy.md",
-        "copy-v2.md"
+        "copy.md"
     ],
     "supportedTargets": [
         "minecraft"
