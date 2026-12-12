@@ -1,6 +1,6 @@
 {
     "name": "gamecode-ja",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "GameCode 日本語チュートリアル",
     "dependencies": {
         "core": "*",
@@ -15,7 +15,8 @@
         "place.md",
         "clean.md",
         "fix.md",
-        "copy.md"
+        "copy.md",
+        "copy-v2.md"
     ],
     "supportedTargets": [
         "minecraft"
